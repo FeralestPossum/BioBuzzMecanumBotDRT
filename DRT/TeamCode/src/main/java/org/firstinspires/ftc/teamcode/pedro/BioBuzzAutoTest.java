@@ -6,7 +6,7 @@ import com.pedropathing.follower.Follower;
 import com.qualcomm.robotcore.util.ElapsedTime;
 /*import com.pedropathing.util.Timer;*/
 
-@TeleOp
+@Autonomous(name="BioBuzz Mecanum Autonomous", group="StarterBot")
 public class BioBuzzAutoTest extends OpMode {
     /* set up variables for pedropathing*/
     private Follower follower;
